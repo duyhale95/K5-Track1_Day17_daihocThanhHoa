@@ -240,18 +240,20 @@ Dựa trên 3 lượt phỏng vấn thực tế ở Chặng 3, nhóm giữ nguy�
 
 ## 4. Chặng 4 — Practice Reflection
 
-1. **Câu hỏi nào đã giúp user kể một tình huống cụ thể?**
-   Câu *Story opener* neo vào **"lần gần nhất"** kết hợp với câu hỏi về hành vi tiếp theo (*"Lúc cần làm, bạn tìm lại bằng cách nào?"*) đã giúp cả 3 người kể được đúng một tình huống thật trong tuần qua: người 1 kể lần chụp màn hình link form ở quán cà phê tối thứ Sáu rồi lục Zalo Cloud + thư viện ảnh tối Chủ nhật; người 2 (`2A202603739`) kể lần gõ *"tối mai gửi mail thầy bản nháp"* vào Apple Notes trưa thứ Tư; người 3 kể lần ghi vội khi đang chạy xe tối Chủ nhật để gửi link cho mentor.
+### 4.1. Hà Lê Duy (`2A202603851`)
 
-2. **Chỗ nào mình cần làm tốt hơn ở lần phỏng vấn thật?**
-   - **Không hỏi trước chi tiết user chưa nhắc:** Ở lượt của mình (`2A202603851`), câu *"Hôm thứ Tư bạn ghi việc gì và ở đâu?"* bị hỏi nhảy bước trước khi người trả lời nhắc tới thứ Tư; ở Lượt 3 cũng mắc lỗi tương tự với từ *"nick phụ"*.
-   - **Không gộp 2 ý trong một câu hỏi:** Khi gộp vế *"giúp bước nào"* và *"hiện tại xoay xở ra sao"* ở Lượt 3, user bỏ qua vế workaround. Lần phỏng vấn thật cần hỏi từng câu ngắn và đợi user trả lời hết mới hỏi tiếp.
-   - **Đào sâu hậu quả & tần suất thêm 1 nhịp:** Lượt 2 mới dừng ở việc cuống cuồng làm trước 24:00, chưa hỏi thêm xem chuyện tương tự đã lặp lại bao nhiêu lần trong tháng. *(Lưu ý Luật #6: 3 cuộc phỏng vấn này mới cho thấy tín hiệu cả Pain A lẫn Pain B, chưa đủ để tuyên bố đã kiểm chứng/validated).*
+1. **Câu hỏi nào đã giúp user kể một tình huống cụ thể?**
+   Trong lượt em phỏng vấn bạn `2A202603739` ([2A202603851-notes.md](interview/2A202603851-notes.md)), hai câu hiệu quả nhất là *"Tới lúc cần làm, bạn tìm lại cái note đó thế nào?"* và *"Tìm ra nhanh vậy thì có chỗ nào vướng không?"*. Nhờ hai câu này, bạn kể rất thật chuyện trưa thứ Tư đang ăn cơm thì ghi *"tối mai gửi mail thầy bản nháp"* vào Apple Notes, tới tối thứ Năm tìm lại chỉ mất 2 giây nhưng cả ngày không mở app nên 21:00 mới nhớ ra để cuống cuồng làm kịp trước 24:00, và trước đó từng thử Reminders nhưng bỏ vì mở 2 app thấy phiền.
+
+2. **Chỗ nào em cần làm tốt hơn ở lần phỏng vấn thật?**
+   - **Không hỏi nhảy bước:** Ở câu hỏi thứ hai, em hỏi *"Hôm thứ Tư bạn ghi việc gì và ở đâu?"* trước khi bạn tự nhắc tới mốc thời gian đó; lần phỏng vấn thật em cần bám sát đúng những gì user vừa nói thay vì nhảy trước.
+   - **Đào sâu hậu quả & tần suất thêm một nhịp:** Sau khi nghe bạn nói bỏ Reminders vì phiền và làm gấp lúc 21:00, em dừng hơi sớm — chưa hỏi thêm chuyện quên như vậy lặp lại mấy lần trong tháng hay có làm giảm chất lượng bài nộp không.
+   - **Giữ kỷ luật Luật #6:** Không vội kết luận giả thuyết đã kiểm chứng (validated) chỉ sau 3 lượt phỏng vấn.
 
 3. **Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao?**
-   Nhóm sửa 4 điểm ở **Conversation Guide — Phiên bản cuối** (mục 3.3): (1) khóa cứng bước xin phép ghi âm trước khi hỏi; (2) bỏ mọi từ khóa nhảy bước như *"thứ Tư"* hay *"nick phụ"* trong câu hỏi; (3) thêm câu probe kiểm tra thói quen mở lại app sau khi ghi (vì ca `2A202603739` làm yếu Pain A và lộ rõ Pain B); (4) tách phản xạ **Dig** thành 2 câu ngắn để không bỏ sót workaround.
+   Khi ghép kết quả 3 lượt (2 lượt nghiêng về Pain A, riêng lượt của em với `2A202603739` làm yếu Pain A và lộ rõ Pain B), nhóm sửa 4 điểm ở **Conversation Guide — Phiên bản cuối** (mục 3.3): (1) khóa cứng bước xin phép ghi âm ngay đầu buổi; (2) bỏ mọi câu hỏi nhắc trước chi tiết user chưa nói tới; (3) thêm câu probe *"Sau khi ghi xong thì trong ngày bạn có mở lại app/chỗ đó để xem không?"* để kiểm tra Pain B; (4) tách câu Dig thành 2 nhịp ngắn để không bỏ sót workaround hiện tại.
 
-**Bùi Quang Hiếu · `2A202603639`**
+### 4.2. Bùi Quang Hiếu (`2A202603639`)
 
 1. **Câu hỏi nào đã giúp user kể một tình huống cụ thể?**
    Câu hỏi neo vào lần gần nhất và hỏi người tham gia đã tìm lại việc bằng cách nào giúp họ kể lại lần tìm form khảo sát tối Chủ nhật: dòng nhắc ở Zalo Cloud, link trong Thư viện ảnh, rồi phải nhắn bạn cùng nhóm xin lại link.
@@ -260,13 +262,7 @@ Dựa trên 3 lượt phỏng vấn thực tế ở Chặng 3, nhóm giữ nguy�
 3. **Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao?**
    Từ lượt của mình, mình đề xuất hỏi sau khi tìm thấy ghi chú còn thiếu thông tin gì để tiếp tục, người tham gia đã làm gì để tìm phần còn thiếu, và lần tương tự gần nhất trước đó xảy ra khi nào. Đây là đề xuất của mình; các chỉnh sửa chung của nhóm được tóm tắt ở trên.
 
-### Practice Reflection cá nhân — Hà Lê Duy · `2A202603851`
-
-1. **Câu hỏi nào đã giúp user kể một tình huống cụ thể?** `[Hà Lê Duy tự điền từ lượt phỏng vấn của mình.]`
-2. **Chỗ nào mình cần làm tốt hơn ở lần phỏng vấn thật?** `[Tự nêu một điểm cụ thể cần cải thiện.]`
-3. **Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao?** `[Nêu phần đã sửa và lý do; phân biệt quyết định chung với đề xuất cá nhân.]`
-
-### Practice Reflection cá nhân — Nguyễn Thiên Bảo · `2A202603861`
+### 4.3. Nguyễn Thiên Bảo (`2A202603861`)
 
 1. **Câu hỏi nào đã giúp user kể một tình huống cụ thể?** `[Nguyễn Thiên Bảo tự điền từ lượt phỏng vấn của mình.]`
 2. **Chỗ nào mình cần làm tốt hơn ở lần phỏng vấn thật?** `[Tự nêu một điểm cụ thể cần cải thiện.]`
@@ -278,20 +274,20 @@ Dựa trên 3 lượt phỏng vấn thực tế ở Chặng 3, nhóm giữ nguy�
 
 ## 5. AI Support Log
 
-**Họ và tên:** Hà Lê Duy · **Mã học viên:** `2A202603851`
+### 5.1. Hà Lê Duy (`2A202603851`)
 
-| STT | Công cụ AI | Mục đích sử dụng | Kết quả AI hỗ trợ | Cách kiểm tra, chỉnh sửa của bản thân |
+| STT | Công cụ AI | Mục đích sử dụng | Kết quả AI hỗ trợ | Cách kiểm tra, chỉnh sửa |
 |---|---|---|---|---|
-| 1 | Trợ lý AI (IDE) | Rà soát toàn bộ template Lab Ngày 17 theo `Lab.md`, `Gate1.md`–`Gate4.md` và hoàn thiện bộ câu hỏi không dẫn dắt cho Case 5 | Hỗ trợ dựng khung Problem Hypothesis Brief (tách Pain A vs Pain B, 6 hướng Solution Parking Lot) và Conversation Guide theo chuỗi `Event → Behavior → Workaround → Consequence` | Tự chốt chọn **Case 5 — Ghi chú: Gom việc từ ghi chú** đúng tiêu chí tuyển 7 ngày, kiểm tra lại toàn bộ câu hỏi để không nhắc AI/nhắc việc và sửa lại những chỗ trước đó AI làm nhầm case hoặc hỏi mớm từ khóa |
-| 2 | Trợ lý AI (IDE) | Chuẩn hóa 3 file `interview/<MSSV>-notes.md`, `TEAM.md` và tổng hợp Chặng 4 từ transcript thật | Tách dữ liệu trong 3 transcript thành bảng tóm tắt Gate 3, mục *Facts & Exact Quotes* và gợi ý các điểm cần sửa cho Conversation Guide | Đối chiếu lại từng quote với transcript thật (không thêm chi tiết không có trong bản ghi), tự rà lỗi hỏi nhảy bước (*"Hôm thứ Tư"*, *"nick phụ"*) và gắn đúng mã học viên phỏng vấn |
+| 1 | Trợ lý AI (IDE) | Format `README.md` theo yêu cầu các chặng và rà lỗi dẫn dắt trong Conversation Guide | Khung 5 phần của `README.md` và bộ câu hỏi theo `Event → Behavior → Workaround → Consequence` | Đối chiếu lại yêu cầu các Gate trên Vlearn, chỉnh lại các câu hỏi bị mớm từ khóa và chốt nội dung theo Case 5 |
+| 2 | Trợ lý AI (IDE) | Hỗ trợ chuẩn hóa **Interview Record** (`2A202603851-notes.md`) từ transcript | Bảng **Interview Record** tách Facts & Exact Quotes với diễn giải | Đối chiếu trực tiếp với bản ghi âm `2A202603851-recording.m4a`, giữ nguyên tín hiệu làm yếu Pain A và tự rà lại lỗi hỏi nhảy bước |
 
-### Bùi Quang Hiếu · `2A202603639`
+### 5.2. Bùi Quang Hiếu (`2A202603639`)
 
 | STT | Công cụ AI | Mục đích sử dụng | Kết quả AI hỗ trợ | Điểm sai/hời hợt và cách tôi tự kiểm tra, chỉnh sửa |
 |---|---|---|---|---|
 | 1 | Trợ lý AI (IDE) | Hệ thống hóa câu chuyện phỏng vấn, hoàn thiện Practice Reflection và chuẩn hóa cấu trúc hồ sơ cá nhân | Sắp xếp hành vi, khó khăn, workaround và hậu quả; đề xuất probe tiếp theo; cập nhật tài liệu và liên kết cá nhân | Ban đầu AI gán nhầm interviewer/file cho Hà Lê Duy; có chỗ diễn đạt nhận định chắc hơn bằng chứng và đề xuất probe theo giả định người tham gia thiếu thông tin. Tôi xác nhận interviewer và mã của mình, đối chiếu ghi chép với nội dung phỏng vấn và review, sửa phần diễn đạt/probe, đồng thời giữ riêng đề xuất cá nhân với quyết định chung của nhóm. |
 
-### Nguyễn Thiên Bảo · `2A202603861`
+### 5.3. Nguyễn Thiên Bảo (`2A202603861`)
 
 | STT | Công cụ AI | Mục đích sử dụng | Kết quả AI hỗ trợ | Điểm sai/hời hợt và cách tôi tự kiểm tra, chỉnh sửa |
 |---|---|---|---|---|
