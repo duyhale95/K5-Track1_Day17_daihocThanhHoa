@@ -222,22 +222,36 @@ Giúp người dùng chuyển các mẩu thông tin ghi vội trong ngày (chữ
 
 ### 3. Conversation Guide — Phiên bản cuối *(Sau phỏng vấn — Chặng 4)*
 
-> `[Cập nhật sau khi hoàn thành Chặng 3: ghi rõ những điểm nhóm đã sửa so với Phiên bản 1 dựa trên lỗi hoặc tín hiệu thực tế từ các lượt phỏng vấn]`
+Dựa trên 3 lượt phỏng vấn thực tế ở Chặng 3, nhóm giữ nguyên khung `Event → Behavior → Workaround → Consequence` và sửa 4 điểm sau trước khi đi fieldwork thật:
+
+1. **Bắt buộc xác nhận consent ghi âm trước khi vào câu đầu tiên:** Ở Lượt 3, người hỏi mới xin phép trò chuyện mà chưa có câu xin phép ghi âm rõ ràng trong transcript; bản cuối đặt câu xin phép ghi âm thành bước riêng ngay sau *Recruitment check*.
+2. **Không hỏi nhảy cóc chi tiết user chưa tự nói ra:** Ở Lượt 2 (hỏi *"Hôm thứ Tư..."*) và Lượt 3 (hỏi *"nhắn vào nick phụ..."*), interviewer vô tình nhắc tên mốc thời gian/kênh lưu trước khi user đề cập. Bản cuối sửa lại hoàn toàn trung tính: chỉ dùng *"lần gần nhất bạn vừa kể"* và *"chỗ bạn vừa lưu"* để follow đúng câu chuyện của user.
+3. **Bổ sung câu đào sâu thói quen sau khi ghi (kiểm tra Pain B):** Lượt 2 (`2A202603739`) cho thấy user tìm lại trong Apple Notes chỉ mất 2 giây nhưng vẫn làm sát hạn vì ghi xong là đóng app luôn, cả ngày không mở lại. Nhóm bổ sung 1 câu probe: *“Sau khi ghi xong thì trong ngày đó bạn có mở lại chỗ đó xem không, hay tới lúc nào mới nhớ ra?”*
+4. **Tách câu Dig thành 2 nhịp ngắn khi user nêu mong muốn:** Ở Lượt 3, khi gộp cả *"giúp bước nào"* và *"hiện tại xoay xở ra sao"* vào một câu, user chỉ trả lời vế đầu. Bản cuối tách thành 2 câu riêng để luôn thu được workaround hiện tại.
+
+**Bộ câu hỏi đã chỉnh (tóm tắt các câu sửa so với Phiên bản 1):**
+- **Story opener:** *“Kể mình nghe về **lần gần nhất** bạn ghi nhanh một việc cần làm rồi sau đó phải tìm lại đi? Lúc đó là việc gì và chuyện xảy ra khi nào?”*
+- **Probe bổ sung (kiểm tra Pain A vs Pain B):** *“Sau khi ghi xong thì trong ngày bạn có mở lại app/chỗ đó để xem không, hay tới lúc nào bạn mới quay lại?”*
+- **Dig tách 2 nhịp (khi user nói “ước gì...”):**
+  1. *“Việc đó sẽ giúp bạn đỡ bước nào trong câu chuyện vừa rồi?”*
+  2. *“Còn hiện tại khi chưa có cách đó, bạn đang tự xoay xở thế nào để không quên?”*
 
 ---
 
 ## 4. Chặng 4 — Practice Reflection
 
-> `[Cập nhật sau khi hoàn thành Chặng 3]`
-
 1. **Câu hỏi nào đã giúp user kể một tình huống cụ thể?**
-   `[Điền sau Chặng 3]`
-2. **Chỗ nào mình cần làm tốt hơn ở lần phỏng vấn thật?**
-   `[Điền sau Chặng 3]`
-3. **Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao?**
-   `[Điền sau Chặng 3]`
+   Câu *Story opener* neo vào **"lần gần nhất"** kết hợp với câu hỏi về hành vi tiếp theo (*"Lúc cần làm, bạn tìm lại bằng cách nào?"*) đã giúp cả 3 người kể được đúng một tình huống thật trong tuần qua: người 1 kể lần chụp màn hình link form ở quán cà phê tối thứ Sáu rồi lục Zalo Cloud + thư viện ảnh tối Chủ nhật; người 2 (`2A202603739`) kể lần gõ *"tối mai gửi mail thầy bản nháp"* vào Apple Notes trưa thứ Tư; người 3 kể lần ghi vội khi đang chạy xe tối Chủ nhật để gửi link cho mentor.
 
-*(Ghi chú: Interview Record của lượt Hà Lê Duy làm interviewer được lưu tại [interview/notes.md](interview/notes.md).)*
+2. **Chỗ nào mình cần làm tốt hơn ở lần phỏng vấn thật?**
+   - **Không hỏi trước chi tiết user chưa nhắc:** Ở lượt của mình (`2A202603851`), câu *"Hôm thứ Tư bạn ghi việc gì và ở đâu?"* bị hỏi nhảy bước trước khi người trả lời nhắc tới thứ Tư; ở Lượt 3 cũng mắc lỗi tương tự với từ *"nick phụ"*.
+   - **Không gộp 2 ý trong một câu hỏi:** Khi gộp vế *"giúp bước nào"* và *"hiện tại xoay xở ra sao"* ở Lượt 3, user bỏ qua vế workaround. Lần phỏng vấn thật cần hỏi từng câu ngắn và đợi user trả lời hết mới hỏi tiếp.
+   - **Đào sâu hậu quả & tần suất thêm 1 nhịp:** Lượt 2 mới dừng ở việc cuống cuồng làm trước 24:00, chưa hỏi thêm xem chuyện tương tự đã lặp lại bao nhiêu lần trong tháng. *(Lưu ý Luật #6: 3 cuộc phỏng vấn này mới cho thấy tín hiệu cả Pain A lẫn Pain B, chưa đủ để tuyên bố đã kiểm chứng/validated).*
+
+3. **Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao?**
+   Nhóm sửa 4 điểm ở **Conversation Guide — Phiên bản cuối** (mục 3.3): (1) khóa cứng bước xin phép ghi âm trước khi hỏi; (2) bỏ mọi từ khóa nhảy bước như *"thứ Tư"* hay *"nick phụ"* trong câu hỏi; (3) thêm câu probe kiểm tra thói quen mở lại app sau khi ghi (vì ca `2A202603739` làm yếu Pain A và lộ rõ Pain B); (4) tách phản xạ **Dig** thành 2 câu ngắn để không bỏ sót workaround.
+
+*(Hồ sơ chi tiết của nhóm và từng thành viên xem tại [TEAM.md](TEAM.md): [2A202603639-notes.md](interview/2A202603639-notes.md), [2A202603851-notes.md](interview/2A202603851-notes.md), [2A202603861-notes.md](interview/2A202603861-notes.md).)*
 
 ---
 
@@ -248,4 +262,4 @@ Giúp người dùng chuyển các mẩu thông tin ghi vội trong ngày (chữ
 | STT | Công cụ AI | Mục đích sử dụng | Kết quả AI hỗ trợ | Cách kiểm tra, chỉnh sửa của bản thân |
 |---|---|---|---|---|
 | 1 | Trợ lý AI (IDE) | Rà soát toàn bộ template Lab Ngày 17 theo `Lab.md`, `Gate1.md`–`Gate4.md` và hoàn thiện bộ câu hỏi không dẫn dắt cho Case 5 | Hỗ trợ dựng khung Problem Hypothesis Brief (tách Pain A vs Pain B, 6 hướng Solution Parking Lot) và Conversation Guide theo chuỗi `Event → Behavior → Workaround → Consequence` | Tự chốt chọn **Case 5 — Ghi chú: Gom việc từ ghi chú** đúng tiêu chí tuyển 7 ngày, kiểm tra lại toàn bộ câu hỏi để không nhắc AI/nhắc việc và sửa lại những chỗ trước đó AI làm nhầm case hoặc hỏi mớm từ khóa |
-| 2 | `[Bổ sung sau Chặng 3–4 nếu có]` | `[...]` | `[...]` | `[...]` |
+| 2 | Trợ lý AI (IDE) | Chuẩn hóa 3 file `interview/<MSSV>-notes.md`, `TEAM.md` và tổng hợp Chặng 4 từ transcript thật | Tách dữ liệu trong 3 transcript thành bảng tóm tắt Gate 3, mục *Facts & Exact Quotes* và gợi ý các điểm cần sửa cho Conversation Guide | Đối chiếu lại từng quote với transcript thật (không thêm chi tiết không có trong bản ghi), tự rà lỗi hỏi nhảy bước (*"Hôm thứ Tư"*, *"nick phụ"*) và gắn đúng mã học viên phỏng vấn |
