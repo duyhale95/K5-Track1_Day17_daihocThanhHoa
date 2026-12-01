@@ -224,8 +224,8 @@ Giúp người dùng chuyển các mẩu thông tin ghi vội trong ngày (chữ
 
 Dựa trên 3 lượt phỏng vấn thực tế ở Chặng 3, nhóm giữ nguyên khung `Event → Behavior → Workaround → Consequence` và sửa 4 điểm sau trước khi đi fieldwork thật:
 
-1. **Bắt buộc xác nhận consent ghi âm trước khi vào câu đầu tiên:** Ở Lượt 3, người hỏi mới xin phép trò chuyện mà chưa có câu xin phép ghi âm rõ ràng trong transcript; bản cuối đặt câu xin phép ghi âm thành bước riêng ngay sau *Recruitment check*.
-2. **Không hỏi nhảy cóc chi tiết user chưa tự nói ra:** Ở Lượt 2 (hỏi *"Hôm thứ Tư..."*) và Lượt 3 (hỏi *"nhắn vào nick phụ..."*), interviewer vô tình nhắc tên mốc thời gian/kênh lưu trước khi user đề cập. Bản cuối sửa lại hoàn toàn trung tính: chỉ dùng *"lần gần nhất bạn vừa kể"* và *"chỗ bạn vừa lưu"* để follow đúng câu chuyện của user.
+1. **Bắt buộc xác nhận consent ghi âm trước khi vào câu đầu tiên:** Ở Lượt 3, interviewer đã xin phép ghi âm trước khi bấm ghi nên bản ghi chỉ còn câu xin phép phỏng vấn, không lưu lại được bằng chứng consent; bản cuối đặt câu xin phép ghi âm thành bước riêng ngay sau *Recruitment check* và nhắc lại câu đồng ý ngay sau khi bấm ghi.
+2. **Không hỏi nhảy cóc chi tiết user chưa tự nói ra:** Ở Lượt 2 (hỏi *"Hôm thứ Tư..."*) và Lượt 3 (hỏi *"Việc tự động nhắc nhở vào buổi tối sẽ giúp ích gì cho bạn?"*), interviewer vô tình đưa vào câu hỏi chi tiết user chưa đề cập — ở Lượt 3 còn là đúng chi tiết của solution directive ("mỗi tối… đặt nhắc việc"). Bản cuối sửa lại hoàn toàn trung tính: chỉ dùng *"lần gần nhất bạn vừa kể"* và *"chỗ bạn vừa lưu"* để follow đúng câu chuyện của user.
 3. **Bổ sung câu đào sâu thói quen sau khi ghi (kiểm tra Pain B):** Lượt 2 (`2A202603739`) cho thấy user tìm lại trong Apple Notes chỉ mất 2 giây nhưng vẫn làm sát hạn vì ghi xong là đóng app luôn, cả ngày không mở lại. Nhóm bổ sung 1 câu probe: *“Sau khi ghi xong thì trong ngày đó bạn có mở lại chỗ đó xem không, hay tới lúc nào mới nhớ ra?”*
 4. **Tách câu Dig thành 2 nhịp ngắn khi user nêu mong muốn:** Ở Lượt 3, khi gộp cả *"giúp bước nào"* và *"hiện tại xoay xở ra sao"* vào một câu, user chỉ trả lời vế đầu. Bản cuối tách thành 2 câu riêng để luôn thu được workaround hiện tại.
 
@@ -264,9 +264,15 @@ Dựa trên 3 lượt phỏng vấn thực tế ở Chặng 3, nhóm giữ nguy�
 
 ### 4.3. Nguyễn Thiên Bảo (`2A202603861`)
 
-1. **Câu hỏi nào đã giúp user kể một tình huống cụ thể?** `[Nguyễn Thiên Bảo tự điền từ lượt phỏng vấn của mình.]`
-2. **Chỗ nào mình cần làm tốt hơn ở lần phỏng vấn thật?** `[Tự nêu một điểm cụ thể cần cải thiện.]`
-3. **Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao?** `[Nêu phần đã sửa và lý do; phân biệt quyết định chung với đề xuất cá nhân.]`
+1. **Câu hỏi nào đã giúp user kể một tình huống cụ thể?**
+   Trong lượt mình phỏng vấn bạn `2A202603815` ([2A202603861-notes.md](interview/2A202603861-notes.md)), câu đầu tiên mình hỏi về "lần gần nhất" thì bạn trả lời chung chung (hay dùng Google Keep, Zalo Cloud, muốn có tính năng nhắc). Câu Anchor *"Cụ thể lần gần đây nhất bạn gặp tình trạng đó là khi nào?"* kéo bạn về câu chuyện thật: Chủ nhật mentor nhờ đi lấy tài liệu, bạn ghi vội vào điện thoại; sáng hôm sau mentor nhắn hỏi mới nhớ ra, phải mở app ghi chú rồi chuyển sang Zalo, và mất thêm khoảng 10 phút lục nhóm chat tìm địa chỉ tiệm in. Câu tiếp theo *"Sau đó bạn tìm lại thông tin như thế nào?"* giúp bạn kể từng bước tìm lại.
+
+2. **Chỗ nào mình cần làm tốt hơn ở lần phỏng vấn thật?**
+   - **Không lộ solution, không hỏi tương lai:** Mình hỏi *"Việc tự động nhắc nhở vào buổi tối sẽ giúp ích gì cho bạn?"* — cụm "nhắc nhở buổi tối" là chi tiết của solution directive, user chưa hề nói, và câu này hỏi dự đoán nên câu trả lời *"Nếu được nhắc trước thì mình có thể…"* không phải evidence. Lẽ ra nên Dig: *"Lần vừa rồi, nếu có cái đó thì bạn đỡ được bước nào?"*.
+   - **Đào thêm hậu quả và tần suất:** Chưa hỏi tổng thời gian tìm, việc lấy tài liệu có bị trễ không, và lần tương tự trước đó là khi nào — dù user đã nói *"nhiều lúc mình vẫn phải đợi người khác nhắc mới nhớ ra"*, một tín hiệu Pain B đáng đào tiếp.
+
+3. **Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao?**
+   Lượt của mình là căn cứ cho các điểm (1), (2) và (4) trong Phiên bản cuối: thêm bước xin phép ghi âm riêng và nhắc lại câu đồng ý ngay sau khi bấm ghi (mình đã xin phép trước khi ghi nên bản ghi chỉ còn câu xin phép phỏng vấn, không lưu lại được bằng chứng consent), bỏ các câu đưa chi tiết user chưa nói, và tách câu Dig thành 2 nhịp. Lượt của mình cũng có tín hiệu Pain B (không tự nhớ ra, chờ mentor nhắc), cùng chiều với lượt của Duy, nên mình đồng ý thêm probe (3) *"Sau khi ghi xong thì trong ngày bạn có mở lại không?"*. Đề xuất cá nhân thêm: hỏi *"Lần trước đó gần nhất chuyện này xảy ra khi nào?"* để biết đây là pattern hay sự cố đơn lẻ.
 
 *(Hồ sơ chi tiết của nhóm và từng thành viên xem tại [TEAM.md](TEAM.md): [2A202603639-notes.md](interview/2A202603639-notes.md), [2A202603851-notes.md](interview/2A202603851-notes.md), [2A202603861-notes.md](interview/2A202603861-notes.md).)*
 
@@ -291,4 +297,4 @@ Dựa trên 3 lượt phỏng vấn thực tế ở Chặng 3, nhóm giữ nguy�
 
 | STT | Công cụ AI | Mục đích sử dụng | Kết quả AI hỗ trợ | Điểm sai/hời hợt và cách tôi tự kiểm tra, chỉnh sửa |
 |---|---|---|---|---|
-| 1 | `[Điền công cụ hoặc “Không sử dụng”]` | `[Điền mục đích sử dụng AI cho bài này]` | `[Điền nội dung AI hỗ trợ]` | `[Nêu điểm sai/hời hợt và cách tự kiểm tra/chỉnh sửa; nếu không dùng AI, ghi “Không áp dụng”.]` |
+| 1 | Claude Code (IDE) | Chuẩn hóa Interview Record từ transcript | Tách Facts/Quotes khỏi diễn giải; chỉ ra câu hỏi lộ solution | AI không nghe được ghi âm, để trống consent/hình thức. Tôi tự điền và nghe lại bản ghi để kiểm tra quote. |
