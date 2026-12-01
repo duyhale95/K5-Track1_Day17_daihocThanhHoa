@@ -7,7 +7,7 @@
 - **Email:** 26ai.duyhl2@vinuni.edu.vn
 - **GitHub:** `duyhale95`
 - **Ngày bắt đầu làm:** `01/12/2026`
-- **Tên nhóm:** `[Điền tên nhóm]`
+- **Tên nhóm:** `daihocThanhHoa`
 - **Case đã chọn:** Case 5 — Ghi chú: Gom việc từ ghi chú *(dùng xuyên suốt Ngày 17–19)*
 
 **Thành viên nhóm (3 người):**
@@ -251,6 +251,27 @@ Dựa trên 3 lượt phỏng vấn thực tế ở Chặng 3, nhóm giữ nguy�
 3. **Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao?**
    Nhóm sửa 4 điểm ở **Conversation Guide — Phiên bản cuối** (mục 3.3): (1) khóa cứng bước xin phép ghi âm trước khi hỏi; (2) bỏ mọi từ khóa nhảy bước như *"thứ Tư"* hay *"nick phụ"* trong câu hỏi; (3) thêm câu probe kiểm tra thói quen mở lại app sau khi ghi (vì ca `2A202603739` làm yếu Pain A và lộ rõ Pain B); (4) tách phản xạ **Dig** thành 2 câu ngắn để không bỏ sót workaround.
 
+**Bùi Quang Hiếu · `2A202603639`**
+
+1. **Câu hỏi nào đã giúp user kể một tình huống cụ thể?**
+   Câu hỏi neo vào lần gần nhất và hỏi người tham gia đã tìm lại việc bằng cách nào giúp họ kể lại lần tìm form khảo sát tối Chủ nhật: dòng nhắc ở Zalo Cloud, link trong Thư viện ảnh, rồi phải nhắn bạn cùng nhóm xin lại link.
+2. **Chỗ nào mình cần làm tốt hơn ở lần phỏng vấn thật?**
+   Mình cần hỏi tiếp lần tương tự gần nhất trước đó xảy ra khi nào để hiểu tần suất, và tìm hiểu rõ hơn quá trình ghép lại thông tin để biết nơi nộp.
+3. **Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao?**
+   Từ lượt của mình, mình đề xuất hỏi sau khi tìm thấy ghi chú còn thiếu thông tin gì để tiếp tục, người tham gia đã làm gì để tìm phần còn thiếu, và lần tương tự gần nhất trước đó xảy ra khi nào. Đây là đề xuất của mình; các chỉnh sửa chung của nhóm được tóm tắt ở trên.
+
+### Practice Reflection cá nhân — Hà Lê Duy · `2A202603851`
+
+1. **Câu hỏi nào đã giúp user kể một tình huống cụ thể?** `[Hà Lê Duy tự điền từ lượt phỏng vấn của mình.]`
+2. **Chỗ nào mình cần làm tốt hơn ở lần phỏng vấn thật?** `[Tự nêu một điểm cụ thể cần cải thiện.]`
+3. **Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao?** `[Nêu phần đã sửa và lý do; phân biệt quyết định chung với đề xuất cá nhân.]`
+
+### Practice Reflection cá nhân — Nguyễn Thiên Bảo · `2A202603861`
+
+1. **Câu hỏi nào đã giúp user kể một tình huống cụ thể?** `[Nguyễn Thiên Bảo tự điền từ lượt phỏng vấn của mình.]`
+2. **Chỗ nào mình cần làm tốt hơn ở lần phỏng vấn thật?** `[Tự nêu một điểm cụ thể cần cải thiện.]`
+3. **Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao?** `[Nêu phần đã sửa và lý do; phân biệt quyết định chung với đề xuất cá nhân.]`
+
 *(Hồ sơ chi tiết của nhóm và từng thành viên xem tại [TEAM.md](TEAM.md): [2A202603639-notes.md](interview/2A202603639-notes.md), [2A202603851-notes.md](interview/2A202603851-notes.md), [2A202603861-notes.md](interview/2A202603861-notes.md).)*
 
 ---
@@ -263,3 +284,15 @@ Dựa trên 3 lượt phỏng vấn thực tế ở Chặng 3, nhóm giữ nguy�
 |---|---|---|---|---|
 | 1 | Trợ lý AI (IDE) | Rà soát toàn bộ template Lab Ngày 17 theo `Lab.md`, `Gate1.md`–`Gate4.md` và hoàn thiện bộ câu hỏi không dẫn dắt cho Case 5 | Hỗ trợ dựng khung Problem Hypothesis Brief (tách Pain A vs Pain B, 6 hướng Solution Parking Lot) và Conversation Guide theo chuỗi `Event → Behavior → Workaround → Consequence` | Tự chốt chọn **Case 5 — Ghi chú: Gom việc từ ghi chú** đúng tiêu chí tuyển 7 ngày, kiểm tra lại toàn bộ câu hỏi để không nhắc AI/nhắc việc và sửa lại những chỗ trước đó AI làm nhầm case hoặc hỏi mớm từ khóa |
 | 2 | Trợ lý AI (IDE) | Chuẩn hóa 3 file `interview/<MSSV>-notes.md`, `TEAM.md` và tổng hợp Chặng 4 từ transcript thật | Tách dữ liệu trong 3 transcript thành bảng tóm tắt Gate 3, mục *Facts & Exact Quotes* và gợi ý các điểm cần sửa cho Conversation Guide | Đối chiếu lại từng quote với transcript thật (không thêm chi tiết không có trong bản ghi), tự rà lỗi hỏi nhảy bước (*"Hôm thứ Tư"*, *"nick phụ"*) và gắn đúng mã học viên phỏng vấn |
+
+### Bùi Quang Hiếu · `2A202603639`
+
+| STT | Công cụ AI | Mục đích sử dụng | Kết quả AI hỗ trợ | Điểm sai/hời hợt và cách tôi tự kiểm tra, chỉnh sửa |
+|---|---|---|---|---|
+| 1 | Trợ lý AI (IDE) | Hệ thống hóa câu chuyện phỏng vấn, hoàn thiện Practice Reflection và chuẩn hóa cấu trúc hồ sơ cá nhân | Sắp xếp hành vi, khó khăn, workaround và hậu quả; đề xuất probe tiếp theo; cập nhật tài liệu và liên kết cá nhân | Ban đầu AI gán nhầm interviewer/file cho Hà Lê Duy; có chỗ diễn đạt nhận định chắc hơn bằng chứng và đề xuất probe theo giả định người tham gia thiếu thông tin. Tôi xác nhận interviewer và mã của mình, đối chiếu ghi chép với nội dung phỏng vấn và review, sửa phần diễn đạt/probe, đồng thời giữ riêng đề xuất cá nhân với quyết định chung của nhóm. |
+
+### Nguyễn Thiên Bảo · `2A202603861`
+
+| STT | Công cụ AI | Mục đích sử dụng | Kết quả AI hỗ trợ | Điểm sai/hời hợt và cách tôi tự kiểm tra, chỉnh sửa |
+|---|---|---|---|---|
+| 1 | `[Điền công cụ hoặc “Không sử dụng”]` | `[Điền mục đích sử dụng AI cho bài này]` | `[Điền nội dung AI hỗ trợ]` | `[Nêu điểm sai/hời hợt và cách tự kiểm tra/chỉnh sửa; nếu không dùng AI, ghi “Không áp dụng”.]` |

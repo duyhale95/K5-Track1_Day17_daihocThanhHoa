@@ -1,6 +1,6 @@
 # Thông tin nhóm · Lab Ngày 17
 
-- **Tên nhóm:** `[Điền tên nhóm]`
+- **Tên nhóm:** `daihocThanhHoa`
 - **Ngày làm bài:** `01/12/2026`
 - **Case đã chọn:** Case 5 — Ghi chú: Gom việc từ ghi chú *(dùng xuyên suốt Ngày 17–19)*
 
